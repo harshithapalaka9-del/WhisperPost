@@ -238,6 +238,6 @@ Engineering student focused on Cybersecurity, IoT, Blockchain and emerging techn
 
 ## 📄 License
 
-No license has been added to the repository yet.
+WhisperPost is released under the MIT License.
 
 
