@@ -112,7 +112,6 @@ WhisperPost/
 ```
 
 ---
-⚙ 
 
 ## ⚙ Technology Stack
 - **HTML5** — application structure
