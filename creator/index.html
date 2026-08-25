@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WhisperPost — Creator Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=Cinzel:wght@500;700&family=Dancing+Script:wght@500;700&family=Great+Vibes&family=Parisienne&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./creator.css?v=15">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><div class="brand-mark">💌</div><div><h1>WHISPERPOST</h1><p>Letters should feel like memories.</p></div></div>
+  <div class="top-actions"><button id="saveBtn">💾 Save</button><button id="randomBtn">✨ Randomize</button><button id="resetBtn">↻ Reset</button><button id="shareBtn" class="primary">🔗 Share Letter</button></div>
+</header>
+<main class="workspace">
+<aside class="tool-column">
+  <div class="column-heading"><span>CREATOR STUDIO</span><strong>Build the moment</strong></div>
+  <section class="card"><h2>🖋 Letter</h2>
+    <label>Recipient<input id="recipient" placeholder="Who is this for?"></label>
+    <label>Sender<input id="sender" placeholder="Your name"></label>
+    <label>Greeting<input id="greeting" placeholder="Dear"></label>
+    <label>Signature<input id="signature" placeholder="With love,"></label>
+    <label>Message<textarea id="message" rows="8" placeholder="Write something worth keeping..."></textarea></label>
+  </section>
+  <section class="card"><h2>💌 Envelope</h2><div class="mini-label">MAGICAL PALETTE</div><div id="paletteGrid" class="palette-grid"></div>
+    <label>Envelope Design<select id="envelopeDesign"><option value="botanical">🌿 Botanical Garden</option><option value="celestial">🌌 Celestial Night</option><option value="royal">👑 Royal Filigree</option><option value="lace">🤍 Vintage Lace</option><option value="ribbon">🎀 Silk Ribbon</option><option value="minimal">◌ Quiet Minimal</option></select></label>
+    <div class="two"><label>Wax Seal<select id="waxSeal"><option value="heart">❤️ Heart</option><option value="rose">🌹 Rose</option><option value="butterfly">🦋 Butterfly</option><option value="moon">🌙 Moon</option><option value="star">⭐ Star</option><option value="crown">👑 Crown</option><option value="diamond">💎 Diamond</option><option value="dove">🕊️ Dove</option></select></label>
+    <label>Seal Color<select id="waxColor"><option value="ruby">Ruby</option><option value="rose">Rose</option><option value="gold">Antique Gold</option><option value="amethyst">Amethyst</option><option value="emerald">Emerald</option><option value="obsidian">Obsidian</option></select></label></div>
+    <div class="two"><label>Stamp<select id="stamp"><option value="rose">🌹 Rose</option><option value="moon">🌙 Moon</option><option value="bird">🕊️ Bird</option><option value="butterfly">🦋 Butterfly</option><option value="star">✦ Star</option><option value="crown">♛ Crown</option><option value="post">✉ Vintage Post</option><option value="none">None</option></select></label>
+    <label>Ornament<select id="ornament"><option value="none">None</option><option value="pearls">Pearl Garland</option><option value="lace">Handmade Lace</option><option value="stars">Celestial Stars</option><option value="vines">Botanical Vine</option><option value="goldchain">Gold Chain</option><option value="corners">Filigree Corners</option></select></label></div>
+    <p class="design-note">The envelope has no separate “inner lining” control because the sealed envelope never exposes its interior. The reverse flap is styled automatically to match the selected palette.</p>
+  </section>
+  <section class="card"><h2>📜 Letter Design</h2>
+    <label>Paper Theme<select id="paperTheme"><option value="ivory">Antique Ivory</option><option value="blush">Rose Blush</option><option value="moon">Moonlight Blue</option><option value="garden">Garden Paper</option><option value="midnight">Midnight & Gold</option><option value="parchment">Old Parchment</option></select></label>
+    <label>Border<select id="border"><option value="gold">Antique Gold</option><option value="double">Double Gold</option><option value="rose">Pressed Rose</option><option value="vine">Botanical Vine</option><option value="lace">Lace</option><option value="none">None</option></select></label>
+    <label>Watermark<select id="watermark"><option value="heart">♥ Heart</option><option value="rose">🌹 Rose</option><option value="butterfly">🦋 Butterfly</option><option value="moon">🌙 Moon</option><option value="stars">✦ Starlight</option><option value="cloud">☁ Cloud</option></select></label>
+    <label>Paper Texture<select id="texture"><option value="paper">Fine Paper</option><option value="linen">Linen</option><option value="grain">Handmade Grain</option><option value="silk">Silk Wash</option><option value="none">Smooth</option></select></label>
+    <label>Corner Detail<select id="corner"><option value="none">None</option><option value="ornate">Ornate Corners</option><option value="leaves">Leaf Corners</option><option value="stars">Star Corners</option></select></label>
+  </section>
+  <section class="card"><h2>✒ Typography</h2>
+    <label>Body Font<select id="bodyFont"><option value="'Playfair Display',serif">Playfair Display</option><option value="'Dancing Script',cursive">Dancing Script</option><option value="'Parisienne',cursive">Parisienne</option><option value="'Allura',cursive">Allura</option><option value="'Cinzel',serif">Cinzel</option></select></label>
+    <label>Signature Font<select id="signatureFont"><option value="'Great Vibes',cursive">Great Vibes</option><option value="'Allura',cursive">Allura</option><option value="'Parisienne',cursive">Parisienne</option></select></label>
+    <label>Ink Color<input id="ink" type="color" value="#4f4038"></label>
+  </section>
+  <section class="card"><h2>🌙 Atmosphere</h2>
+    <div class="sound-row"><select id="sound"><option value="none">No ambience</option><option value="rain">🌧 Rain</option><option value="fireplace">🔥 Fireplace</option><option value="piano">🎹 Piano</option><option value="ocean">🌊 Ocean</option><option value="cafe">☕ Cafe</option><option value="birds">🐦 Birds</option><option value="thunder">⛈ Thunder</option><option value="vinyl">📻 Vinyl</option></select><button id="soundBtn" class="small">▶ Preview</button></div>
+    <label>Ambient Volume<input id="ambientVolume" type="range" min="0.2" max="1" step="0.01" value="1"></label>
+    <label>Magic Effect<select id="effect"><option value="none">None</option><option value="petals">🌸 Falling Petals</option><option value="sparkles">✦ Golden Sparkles</option><option value="snow">❄ Soft Snow</option><option value="hearts">♡ Floating Hearts</option><option value="dust">· Dream Dust</option><option value="fireflies">• Fireflies</option><option value="constellation">✧ Constellation Drift</option><option value="aurora">◌ Aurora Veil</option><option value="embers">• Warm Embers</option><option value="moonmotes">✦ Moon Motes</option></select></label>
+    <label>Effect Intensity<input id="effectIntensity" type="range" min="1" max="8" step="1" value="3"></label>
+    <label class="check"><input id="protected" type="checkbox"> Protect with passcode</label>
+    <label id="passWrap" class="hidden">Passcode<input id="passcode" type="password" placeholder="Enter a passcode"></label>
+  </section>
+</aside>
+<section class="stage-column"><div class="stage-head"><div><span>LIVE SCENE</span><strong>Envelope preview</strong></div><em id="saveState">Ready</em></div>
+  <div class="scene" id="scene"><div class="scene-overlay"></div><div id="fx"></div>
+    <div class="envelope" id="envelope">
+      <div class="env-face front" id="envFront"><div class="front-paper"></div><div class="design-layer" id="designFront"></div><div class="ornament front-ornament" id="ornamentFront"></div><div class="postal front-postal"><small>TO</small><strong id="toPreview">Recipient</strong><small>FROM</small><strong id="fromPreview">Sender</strong></div><div class="stamp" id="stampFront"></div></div>
+      <div class="env-face back" id="envBack"><div class="back-paper"></div><div class="design-layer" id="designBack"></div><div class="back-flap"></div><div class="back-side left"></div><div class="back-side right"></div><div class="back-bottom"></div><div class="ornament back-ornament" id="ornamentBack"></div><div class="wax" id="wax">❤</div></div>
+    </div>
+    <button id="flipBtn" class="stage-button">↔ Flip Envelope</button><div class="scene-caption">Front: address + stamp · Back: flap + wax seal</div>
+  </div>
+</section>
+<aside class="preview-column"><div class="stage-head"><div><span>LETTER PREVIEW</span><strong id="previewTitle">A letter for you</strong></div></div><div class="paper-scroll"><article class="letter-paper" id="letterPreview"><div class="paper-corners" id="paperCorners"></div><div class="watermark" id="wm">♥</div><div class="paper-content"><div class="date-line" id="dateLine"></div><div class="greeting" id="greetingPreview"></div><div class="message" id="messagePreview"></div><div class="signature" id="signaturePreview"></div><div class="sender" id="senderPreview"></div></div></article></div></aside>
+</main>
+<div class="modal hidden" id="shareModal"><div class="modal-card"><button class="close" id="closeShare">×</button><div class="share-icon">💌</div><span class="eyebrow">SEND THE EXPERIENCE</span><h2>Your letter is ready.</h2><p>The recipient opens the cinematic viewer — never the editor.</p><div class="share-preview"><span>TO</span><strong id="shareRecipient"></strong><span>FROM</span><strong id="shareSender"></strong></div><input id="shareUrl" readonly><div class="share-actions"><button class="primary" id="copyBtn">🔗 Copy Link</button><button id="nativeBtn">📤 Share</button><button id="waBtn">💬 WhatsApp</button><button id="tgBtn">✈ Telegram</button><button id="mailBtn">✉ Email</button></div><div class="share-note">For GitHub Pages, this becomes a public viewer URL. A local <code>file://</code> link only works on the same computer.</div></div></div>
+<div class="toast hidden" id="toast"></div>
+<script src="./creator.js?v=15"></script>
+</body></html>
