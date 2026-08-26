@@ -2,7 +2,7 @@
 
 **A magical digital letter experience designed to feel like receiving a real letter from someone special.**
 
-🌐 **Live Demo:** https://github.com/harshithapalaka9-del/WhisperPost/
+🌐 **Live Demo:** https://harshithapalaka9-del.github.io/WhisperPost/
 
 WhisperPost turns a simple digital message into a small interactive experience: choose the envelope, personalize the letter, share a generated link, and let the recipient discover the letter through a cinematic viewer.
 
