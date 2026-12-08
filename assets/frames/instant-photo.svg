@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="none">
+ <defs>
+  <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#fffefa"/><stop offset="1" stop-color="#e7dfd2"/></linearGradient>
+  <filter id="shadow" x="-10%" y="-10%" width="120%" height="125%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#382a20" flood-opacity=".32"/></filter>
+ </defs>
+ <path d="M72 35h856q38 0 38 38v854q0 38-38 38H72q-38 0-38-38V73q0-38 38-38z M59 59H941V787H59Z" fill="url(#paper)" fill-rule="evenodd" filter="url(#shadow)"/>
+ <path d="M85 49h830q26 0 26 26v712H59V75q0-26 26-26z" fill="none" stroke="#fff" stroke-width="8"/>
+ <path d="M59 787h882v112q0 26-26 26H85q-26 0-26-26z" fill="url(#paper)"/>
+ <path d="M89 77h822v681H89z" fill="none" stroke="#b4a897" stroke-opacity=".28" stroke-width="3"/>
+</svg>

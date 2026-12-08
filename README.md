@@ -10,25 +10,27 @@ WhisperPost turns a simple digital message into a small interactive experience: 
 
 ## ✨ What WhisperPost Does
 
-WhisperPsot has two separate experiences:
+WhisperPost has two separate experiences:
 
 ### 🖋 Creator Studio
 
 The sender creates and personalizes the letter.
 
 - Custom envelope palettes
-- Envelope designs and ornaments
+- Ten refined envelope designs: Botanical Garden, Celestial Night, Royal Filigree, Scalloped Lace, Silk Ribbon, Art Nouveau, Velvet Damask, Agate Veil, Engraved Gold, and Embossed Ivory
+- Expanded envelope ornaments, including gilded foil and silk bows
 - Stamps and wax seals
-- Paper themes
-- Borders and corner details
+- Nine paper themes and six paper textures
+- Expanded borders and corner details
 - Watermarks
 - Paper textures
-- Body and signature typography
+- Body typography and a selectable signature font for the sender's name
 - Ink colors
 - Ambient sounds
 - Magical visual effects
 - Live letter preview
 - Compressed shareable letter state
+- Downloadable, styled HTML letter and print-to-PDF support
 
 ### ✉ Letter Viewer
 
@@ -59,7 +61,7 @@ The envelope follows a conventional physical structure:
 
 ### 🔗 Shareable Letter
 
-WhsiperPost serializes the letter configuration into a compressed URL.
+WhisperPost serializes the letter configuration into a compressed URL.
 
 ```text
 Creator
@@ -206,17 +208,17 @@ This makes WhisperPost easy to deploy and easy to inspect as a frontend engineer
 
 ## 📌 Current Release
 
-### v1.0.0 — Magical Final
+### v2.0.0 — Personalization Update
 
-This release represents the current stable public version of WhisperPost.
+This release builds on v1.0.0 with expanded creator customization, image and sticker support, richer exports, and a more resilient viewer entry flow.
 
-The focus of v1.0.0 is the complete Creator → Share → Viewer experience rather than adding unnecessary backend complexity.
+The project remains a static, backend-free Creator → Share → Viewer experience. A recipient can open a shared link directly or paste the link into the Viewer when opening the Viewer page without a letter URL.
 
 ---
 
 ## 🔮 Future Ideas
 
-Possible future directions, without changing the current stable release:
+Possible future directions, for future releases:
 
 - Custom domains
 - Optional persistent letters
@@ -240,4 +242,10 @@ Engineering student focused on Cybersecurity, IoT, Blockchain and emerging techn
 
 WhisperPost is released under the MIT License.
 
+
+# v2.0.0 — Customization update
+
+This copy adds a curated transparent-sticker tray, compressed image uploads, photo frames, and a selectable, draggable stamp. Use **None** where you want a plain envelope, paper, texture, watermark, wax seal, or photo frame. Hidden artwork can be shown again from its layer row. Ambient audio can be boosted up to 2.5×; add your own stickers and music by registering their files in the local asset catalogs and sound maps.
+
+The Creator includes three original local music loops (celesta, gentle guitar, and soft strings), plus user-provided ambience, fantasy, birthday, Christmas celebration, and party tracks. Audio is served locally without a remote playback service. Shared Viewer links preserve the chosen design, while downloaded HTML embeds the bundled sticker and frame SVG artwork, uploaded image data, and the selected typography. The font binaries and their individual SIL Open Font License files are in `assets/fonts/`.
 
